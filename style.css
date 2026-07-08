@@ -1,0 +1,306 @@
+/* Reset y Paleta de Colores Orgánica y Cálida */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: #f6f3ee; /* Tono lino/arena cálido */
+    color: #383734;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+    overflow-x: hidden;
+}
+
+.main-container {
+    width: 100%;
+    max-width: 440px;
+    opacity: 0;
+    transform: translateY(15px);
+    animation: fadeInPage 1.2s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes fadeInPage {
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Tipografías */
+h1, h2, h3, .polaroid-caption, .secret-title, .main-quote {
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-weight: 400;
+}
+
+/* Encabezado */
+.header-section { text-align: left; margin-bottom: 35px; }
+.header-section .date {
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    letter-spacing: 0.15em;
+    color: #8a847c;
+    margin-bottom: 8px;
+}
+.header-section h1 { font-size: 2.6rem; color: #1c1b19; margin-bottom: 12px; }
+.welcome-text { font-size: 0.9rem; line-height: 1.65; color: #615e58; font-weight: 300; }
+
+.section-title {
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    color: #8a847c;
+    margin-bottom: 20px;
+    text-align: left;
+    font-weight: 500;
+}
+
+/* Contador */
+.counter-section { 
+    background: #ffffff; 
+    padding: 24px 20px; 
+    border-radius: 16px; 
+    margin-bottom: 40px; 
+    box-shadow: 0 4px 20px rgba(56, 55, 52, 0.04);
+}
+.counter-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; text-align: center; }
+.counter-item span { font-family: 'Cormorant Garamond', serif; font-size: 2rem; color: #1c1b19; display: block; }
+.counter-item label { font-size: 0.65rem; text-transform: uppercase; color: #9c958d; letter-spacing: 0.05em; }
+
+/* Carrusel Clásico con Diseño Polaroid */
+.carousel-container { 
+    margin-bottom: 45px; 
+    width: 100%;
+}
+
+.carousel-wrapper { 
+    position: relative; 
+    width: 100%; 
+    height: 380px; 
+    overflow: hidden;
+}
+
+.slide { 
+    position: absolute; 
+    width: 100%; 
+    height: 100%; 
+    opacity: 0; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: opacity 0.4s ease-in-out;
+    pointer-events: none; 
+}
+
+.slide.active { 
+    opacity: 1; 
+    pointer-events: auto; 
+}
+
+/* Estructura Física de la Polaroid */
+.polaroid-frame {
+    background: #ffffff;
+    width: 290px;
+    padding: 14px 14px 24px 14px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.06);
+    border: 1px solid #eae5dd;
+}
+
+.polaroid-frame img { 
+    width: 100%; 
+    height: 240px; 
+    object-fit: cover; 
+    filter: sepia(5%) contrast(95%); 
+    display: block;
+}
+
+.polaroid-caption { 
+    text-align: center; 
+    margin-top: 15px; 
+    font-size: 1.25rem; 
+    color: #2b2a27; 
+}
+
+/* Controles de Galería */
+.carousel-controls { 
+    display: flex; 
+    justify-content: center; 
+    margin-top: 15px; 
+}
+.carousel-controls button { 
+    background: none; 
+    border: none; 
+    font-size: 0.8rem; 
+    color: #8a847c; 
+    cursor: pointer; 
+    font-family: inherit; 
+    transition: color 0.2s; 
+}
+.carousel-controls button:hover { color: #1c1b19; }
+.carousel-controls .divider { color: #dcd6cd; margin: 0 12px; font-size: 0.8rem; }
+
+
+/* --- NUEVA SECCIÓN ESTÉTICA PARA LA FRASE --- */
+.quote-section {
+    margin: 50px 0;
+    text-align: center;
+    padding: 0 10px;
+}
+
+.quote-decor-line {
+    width: 40px;
+    height: 1px;
+    background-color: #a67c52; /* Detalle de color cobre sutil */
+    margin: 0 auto;
+    opacity: 0.5;
+}
+
+.main-quote {
+    font-size: 1.45rem;
+    line-height: 1.7;
+    color: #2c2b28;
+    padding: 25px 0;
+    text-align: center;
+    letter-spacing: -0.01em;
+}
+
+
+/* Botón "No toques esto" */
+.secret-section { margin-bottom: 40px; }
+.btn-danger { 
+    background: none; 
+    border: 1px solid #a67c52; 
+    color: #a67c52; 
+    padding: 14px; 
+    font-size: 0.75rem; 
+    text-transform: uppercase; 
+    letter-spacing: 0.12em; 
+    border-radius: 30px; 
+    cursor: pointer; 
+    width: 100%; 
+    transition: all 0.3s ease; 
+    font-family: inherit; 
+    font-weight: 500;
+}
+.btn-danger:hover { background: #a67c52; color: #fff; box-shadow: 0 4px 15px rgba(166, 124, 82, 0.2); }
+
+/* Ventana Emergente Secreta (Overlay) */
+.overlay { position: fixed; top: 0; left: 0; width: 100vw; height: 100vh; background: rgba(28, 27, 25, 0.85); backdrop-filter: blur(4px); z-index: 100; display: flex; justify-content: center; align-items: center; padding: 20px; transition: opacity 0.5s ease; }
+.overlay.hidden { opacity: 0; pointer-events: none; }
+.secret-card { background: #ffffff; padding: 35px 30px; border-radius: 16px; text-align: center; max-width: 360px; box-shadow: 0 30px 60px rgba(0,0,0,0.3); transform: scale(0.9); transition: transform 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275); }
+.overlay:not(.hidden) .secret-card { transform: scale(1); }
+.secret-title { font-size: 2.2rem; color: #a67c52; margin-bottom: 12px; }
+.secret-text { font-size: 0.9rem; color: #524f4a; line-height: 1.65; margin-bottom: 25px; font-weight: 300; }
+.btn-close { background: #383734; color: white; border: none; padding: 10px 24px; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.1em; border-radius: 20px; cursor: pointer; font-family: inherit; }
+
+/* Destellos de estrellas */
+.sparkle { position: absolute; background: #e6b97e; border-radius: 50%; pointer-events: none; animation: flash 2s infinite ease-in-out; opacity: 0; }
+@keyframes flash { 0%, 100% { opacity: 0; transform: scale(0.2); } 50% { opacity: 0.8; transform: scale(1); } }
+
+/* Footer */
+.footer-note { font-size: 0.8rem; color: #8a847c; font-weight: 300; padding-bottom: 20px; text-align: center; }
+
+/* =======================
+      FINAL SORPRESA
+======================= */
+
+.final-video-section{
+
+    margin-top:120px;
+    padding:80px 0 40px;
+    text-align:center;
+
+}
+
+.final-content{
+
+    opacity:0;
+    transform:translateY(40px);
+    transition:1.2s;
+
+}
+
+.final-content.visible{
+
+    opacity:1;
+    transform:translateY(0);
+
+}
+
+.final-small{
+
+    font-size:.75rem;
+    text-transform:uppercase;
+    letter-spacing:.18em;
+    color:#8a847c;
+    margin-bottom:25px;
+
+}
+
+.final-title{
+
+    font-family:'Cormorant Garamond',serif;
+    font-size:2rem;
+    font-style:italic;
+    font-weight:400;
+    margin-bottom:20px;
+    color:#1c1b19;
+
+}
+
+.final-text{
+
+    color:#615e58;
+    line-height:1.8;
+    margin-bottom:35px;
+
+}
+
+.video-frame{
+
+    width:100%;
+    max-width:360px;
+    margin:auto;
+
+    background:white;
+    padding:14px;
+
+    border:1px solid #e8e2d9;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+
+}
+
+.video-frame video{
+
+    width:100%;
+    display:block;
+
+}
+
+.final-ending{
+
+    margin-top:45px;
+
+    font-family:'Cormorant Garamond',serif;
+
+    font-size:1.8rem;
+
+    line-height:1.6;
+
+    color:#a67c52;
+
+    opacity:1;
+
+    transition:1s;
+
+}
+
+.hidden-ending{
+
+    opacity:0;
+
+}

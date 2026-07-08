@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para Vos</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div id="secret-overlay" class="overlay hidden">
+        <div id="sparkles-container"></div>
+        <div class="secret-card">
+            <p class="secret-title">jajaja tocaste</p>
+            <p class="secret-text">Solo quería recordarte que sos lo mejor que me pasó, tu felicidad es la mia. Te amo mucho bebe ❤️</p>
+            <button class="btn-close" onclick="closeSecret()">Volver</button>
+        </div>
+    </div>
+
+    <main class="main-container">
+        
+        <header class="header-section">
+            <p class="date">08 . 07 . 2026</p>
+            <h1>Querida More.</h1>
+            <p class="welcome-text">
+                Preparé este espacio como una caja de recuerdos de lo lindo que venimos construyendo, y todo lo que queda por contruir, me hacés muy feliz. Espero que te guste.
+            </p>
+        </header>
+
+        <section class="carousel-container">
+            <p class="section-title">Nuestros recuerdos</p>
+            <div class="carousel-wrapper" id="carousel-track">
+                
+                <div class="slide active">
+                    <div class="polaroid-frame">
+                        <img src="imagenes/20C54BFC-FB9A-463C-95EC-48FFCFE4936D.jpg">
+                        <p class="polaroid-caption"> ❤️🐞 </p>
+                    </div>
+                </div>
+                
+                <div class="slide active">
+                    <div class="polaroid-frame">
+                        <img src="imagenes/24e04f88-e753-471e-80db-f140e98a8fdd.JPG">
+                        <p class="polaroid-caption"> ❤️🐞 </p>
+                    </div>
+                </div>
+                
+                <div class="slide active">
+                    <div class="polaroid-frame">
+                        <img src="imagenes/8e4346b8-b3db-4129-bcb8-d8c5288a9ebe.JPG">
+                        <p class="polaroid-caption"> ❤️🐞 </p>
+                    </div>
+                </div>
+
+                <div class="slide active">
+                    <div class="polaroid-frame">
+                        <img src="imagenes/a37ddd9e-56d1-4cd7-9402-c8235d7ae91d.JPG">
+                        <p class="polaroid-caption"> ❤️🐞 </p>
+                    </div>
+                </div>
+
+                <div class="slide active">
+                    <div class="polaroid-frame">
+                        <img src="imagenes/bd4623cc-8512-4541-9d4c-c327c6d5e722.JPG">
+                        <p class="polaroid-caption"> ❤️🐞 </p>
+                    </div>
+                </div>
+
+                <div class="slide active">
+                    <div class="polaroid-frame">
+                        <img src="imagenes/c06403a3-d544-452a-8b1a-7a9eb352bc39.JPG">
+                        <p class="polaroid-caption"> ❤️🐞 </p>
+                    </div>
+                </div>
+
+                <div class="slide active">
+                    <div class="polaroid-frame">
+                        <img src="imagenes/FullSizeRender.jpeg">
+                        <p class="polaroid-caption"> ❤️🐞 </p>
+                    </div>
+                </div>
+
+                <div class="slide active">
+                    <div class="polaroid-frame">
+                        <img src="imagenes/IMG_0098 (1).JPG">
+                        <p class="polaroid-caption"> ❤️🐞 </p>
+                    </div>
+                </div>
+
+                <div class="slide active">
+                    <div class="polaroid-frame">
+                        <img src="imagenes/IMG_1052.jpeg">
+                        <p class="polaroid-caption"> ❤️🐞 </p>
+                    </div>
+                </div>
+
+                <div class="slide active">
+                    <div class="polaroid-frame">
+                        <img src="imagenes/IMG_1099.jpeg">
+                        <p class="polaroid-caption"> ❤️🐞 </p>
+                    </div>
+                </div>
+
+                <div class="slide active">
+                    <div class="polaroid-frame">
+                        <img src="imagenes/IMG_1418.jpeg">
+                        <p class="polaroid-caption"> ❤️🐞 </p>
+                    </div>
+                </div>
+
+                <div class="slide active">
+                    <div class="polaroid-frame">
+                        <img src="imagenes/IMG_1430.JPG">
+                        <p class="polaroid-caption"> ❤️🐞 </p>
+                    </div>
+                </div>
+
+                <div class="slide active">
+                    <div class="polaroid-frame">
+                        <img src="imagenes/IMG_1673.jpeg">
+                        <p class="polaroid-caption"> ❤️🐞  </p>
+                    </div>
+                </div>
+
+                <div class="slide active">
+                    <div class="polaroid-frame">
+                        <img src="imagenes/IMG_1902.JPG">
+                        <p class="polaroid-caption"> ❤️🐞 </p>
+                    </div>
+                </div>
+
+                <div class="slide active">
+                    <div class="polaroid-frame">
+                        <img src="imagenes/IMG_2157.JPG">
+                        <p class="polaroid-caption"> ❤️🐞 </p>
+                    </div>
+                </div>
+
+                
+            </div>
+            <div class="carousel-controls">
+                <button onclick="moveSlide(-1)">← Anterior</button>
+                <span class="divider">/</span>
+                <button onclick="moveSlide(1)">Siguiente →</button>
+            </div>
+        </section>
+
+        <section class="quote-section">
+            <div class="quote-decor-line"></div>
+            <blockquote class="main-quote">
+                “Existe un antiguo mito oriental que dice que nada sucede por casualidad. Cada encuentro tiene un momento preciso y una razón para existir. A veces conocemos personas que solo pasan por nuestra vida, y otras llegan para cambiarla para siempre.
+                <br><br>
+                No sé si el universo escribe esas historias, pero me gusta creer que el día en que nos conocimos no fue un accidente, sino el comienzo de algo que siempre estuvo esperando suceder.”
+            </blockquote>
+            <div class="quote-decor-line"></div>
+        </section>
+
+        <section class="counter-section">
+            <p class="section-title">Tiempo compartido</p>
+            <div class="counter-grid">
+                <div class="counter-item"><span id="days">00</span><label>Días</label></div>
+                <div class="counter-item"><span id="hours">00</span><label>Horas</label></div>
+                <div class="counter-item"><span id="minutes">00</span><label>Min</label></div>
+                <div class="counter-item"><span id="seconds">00</span><label>Seg</label></div>
+            </div>
+        </section>
+
+        <section class="secret-section">
+            <button class="btn-danger" onclick="triggerSecret()">No toques esto</button>
+        </section>
+
+        <footer class="footer-note">
+            <p>Hecho con amor, Valen.</p>
+        </footer>
+
+        <section class="final-video-section" id="finalSection">
+
+    <div class="final-content">
+
+        <p class="final-small">Todavía no te vayas...</p>
+
+        <div class="video-frame">
+            <video id="loveVideo" controls playsinline preload="metadata">
+                <source src="imagenes/7a44423c-8fd4-43b9-96e6-9aa4d194bd0f (1).mov" type="video/mp4">
+            </video>
+        </div>
+
+        <p class="final-ending hidden-ending" id="endingText">
+            Te amo con mi vida, todos los momentos con vos son los mas especiales ❤️
+            <br>
+            <br><br>
+        </p>
+
+    </div>
+
+</section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
