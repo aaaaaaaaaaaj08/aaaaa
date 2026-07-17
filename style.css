@@ -304,3 +304,52 @@ h1, h2, h3, .polaroid-caption, .secret-title, .main-quote {
     opacity:0;
 
 }
+
+.proposal-section{
+    margin:100px 0;
+    text-align:center;
+}
+
+.proposal-title{
+    font-family:'Cormorant Garamond',serif;
+    font-size:2.2rem;
+    margin-bottom:30px;
+}
+
+.proposal-btn{
+
+    padding:14px 28px;
+    border:none;
+    border-radius:30px;
+    cursor:pointer;
+    font-size:1rem;
+    margin:10px;
+    transition:.3s;
+}
+
+.proposal-btn.yes{
+
+    background:#a67c52;
+    color:white;
+}
+
+.proposal-btn.no{
+
+    background:#ddd;
+}
+
+.proposal-btn:hover{
+
+    transform:scale(1.05);
+}
+
+.hidden-counter{
+
+    display:none;
+}
+
+.proposal-text{
+
+    margin-bottom:20px;
+    color:#615e58;
+}

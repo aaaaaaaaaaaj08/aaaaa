@@ -123,3 +123,51 @@ video.addEventListener("ended",()=>{
     });
 
 });
+
+let proposalDate = localStorage.getItem("proposalDate");
+
+function acceptProposal(){
+
+    if(!proposalDate){
+
+        proposalDate = new Date().getTime();
+        localStorage.setItem("proposalDate", proposalDate);
+    }
+
+    showProposalCounter();
+}
+
+function wrongAnswer(){
+
+    alert("Respuesta incorrecta 😡❤️");
+}
+
+function showProposalCounter(){
+
+    document.getElementById("proposalButtons").style.display="none";
+    document.getElementById("proposalCounter").style.display="block";
+
+    updateProposalCounter();
+
+    setInterval(updateProposalCounter,1000);
+}
+
+function updateProposalCounter(){
+
+    const diff = new Date().getTime()-proposalDate;
+
+    const days=Math.floor(diff/86400000);
+    const hours=Math.floor((diff%86400000)/3600000);
+    const minutes=Math.floor((diff%3600000)/60000);
+    const seconds=Math.floor((diff%60000)/1000);
+
+    document.getElementById("loveDays").innerText=days;
+    document.getElementById("loveHours").innerText=hours;
+    document.getElementById("loveMinutes").innerText=minutes;
+    document.getElementById("loveSeconds").innerText=seconds;
+}
+
+if(proposalDate){
+
+    showProposalCounter();
+}
